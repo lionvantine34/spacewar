@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="graficos.css">
+</head>
+<body>
+    <div class="hub">
+<h1 class="life">VIDAS:</h1>
+        <h3 id="hearts">❤️❤️❤️</h3>
+        <h1 class="poder">ENERGIA:</h1>
+        <div class="power-container">
+            <div class="power-bar" id="powerBar"></div>
+        </div>
+
+    </div>
+    <div id="world">
+        <div class="layer far-bg">
+            <img src="imagens/O vasto cosmos e seus planetas.png" alt="cosmos">
+        </div>
+        <div class="layer stars"></div>
+    <div class="layer mid-bg"></div>
+    </div>
+    
+    <!-- Game Over Overlay -->
+    <div id="gameOver" style="display: none;">
+        <div class="gameOverContent">
+            <h1>GAME OVER</h1>
+            <p id="finalScore">Pontuação Final: 0</p>
+            <button onclick="location.reload()">TENTAR NOVAMENTE</button>
+            <button onclick="window.location.href='menu.html'">VOLTAR AO MENU</button>
+        </div>
+    </div>
+    
+    <div class="nave" id="nave">
+        <img src="imagens/Nave futurista em pixel art.png" alt="nave">
+    </div>
+<script src="mecanica.js"></script>
+</body>
+</html>
